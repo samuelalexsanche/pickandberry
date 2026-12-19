@@ -1,0 +1,5 @@
+# pickandberry
+
+> Puesto de postres en Avenida Niños Héroes. Vende fresas con crema, matcha y otros postres. Atiende pedidos y dudas por teléfono: 33 4790 1796.
+
+- [Página principal](https://samuelalexsanche.github.io/pickandberry/): qué vende, cómo pedir, ubicación y teléfono

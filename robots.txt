@@ -1,0 +1,4 @@
+# Vista previa: no indexar hasta que el cliente confirme.
+# Al lanzar: cambiar a "Allow: /" y agregar la línea Sitemap.
+User-agent: *
+Disallow: /
