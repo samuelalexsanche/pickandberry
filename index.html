@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,9 +40,62 @@
       "image": "https://samuelalexsanche.github.io/pickandberry/og.png",
       "telephone": "+523347901796",
       "servesCuisine": "Postres",
+      "hasMenu": {
+        "@type": "Menu",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Fresas con crema",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Chico",
+                "price": 60,
+                "priceCurrency": "MXN"
+              },
+              {
+                "@type": "Offer",
+                "name": "Mediano",
+                "price": 110,
+                "priceCurrency": "MXN"
+              },
+              {
+                "@type": "Offer",
+                "name": "Grande",
+                "price": 180,
+                "priceCurrency": "MXN"
+              }
+            ]
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Matcha",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "250 ml",
+                "price": 50,
+                "priceCurrency": "MXN"
+              },
+              {
+                "@type": "Offer",
+                "name": "500 ml",
+                "price": 110,
+                "priceCurrency": "MXN"
+              },
+              {
+                "@type": "Offer",
+                "name": "1 litro",
+                "price": 170,
+                "priceCurrency": "MXN"
+              }
+            ]
+          }
+        ]
+      },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Avenida Niños Héroes",
+        "streetAddress": "Calle Carpinteros 559, colonia La Paz",
         "addressCountry": "MX"
       }
     },
@@ -158,7 +211,12 @@
           <use href="#fresa" x="212" y="84" width="92" height="114" transform="rotate(14 258 142)"/>
         </svg>
         <h3>Fresas con crema</h3>
-        <p>Fresa y crema, el postre de siempre. Pregunta por tamaños y precios al llamar.</p>
+        <p>Fresa y crema, el postre de siempre.</p>
+        <dl class="precios">
+          <div><dt>Chico</dt><dd>$60</dd></div>
+          <div><dt>Mediano</dt><dd>$110</dd></div>
+          <div><dt>Grande</dt><dd>$180</dd></div>
+        </dl>
       </article>
       <article class="postre">
         <svg viewBox="0 0 320 200" role="img" aria-label="Ilustración de un tazón de matcha con su batidor de bambú">
@@ -175,7 +233,12 @@
           </g>
         </svg>
         <h3>Matcha</h3>
-        <p>Té verde japonés en polvo, de color intenso. Llama y te contamos cómo lo preparamos.</p>
+        <p>Té verde japonés en polvo, de color intenso.</p>
+        <dl class="precios">
+          <div><dt>250 ml</dt><dd>$50</dd></div>
+          <div><dt>500 ml</dt><dd>$110</dd></div>
+          <div><dt>1 litro</dt><dd>$170</dd></div>
+        </dl>
       </article>
     </div>
     <p class="otros">También tenemos otros postres. Pregunta por teléfono cuáles hay hoy.</p>
@@ -186,8 +249,8 @@
       <h2 id="t-pedir">Pedir es una llamada</h2>
       <ol>
         <li><h3>Llámanos</h3><p>Marca al <a href="tel:+523347901796" data-cta="pasos">33 4790 1796</a>.</p></li>
-        <li><h3>Dinos qué se te antoja</h3><p>Pregunta precios, tamaños o lo que necesites saber.</p></li>
-        <li><h3>Acuerda tu pedido</h3><p>Te decimos cuándo está listo y cómo lo recibes.</p></li>
+        <li><h3>Dinos qué se te antoja</h3><p>Elige tu postre y el tamaño, o pregunta lo que necesites saber.</p></li>
+        <li><h3>Recibe tu pedido</h3><p>Te lo llevamos a domicilio o te lo entregamos en el local.</p></li>
       </ol>
     </div>
   </section>
@@ -196,8 +259,9 @@
     <div>
       <h2 id="t-ubicacion">Nos encuentras en Avenida Niños Héroes</h2>
       <dl>
-        <div><dt>Punto exacto</dt><dd><span class="pendiente">Por confirmar</span> Llama y te guiamos.</dd></div>
-        <div><dt>Horario</dt><dd><span class="pendiente">Por confirmar</span> Pregunta antes de venir.</dd></div>
+        <div><dt>Punto exacto</dt><dd>Calle Carpinteros 559, colonia La Paz</dd></div>
+        <div><dt>Horario</dt><dd>2:00 pm a 9:30 pm</dd></div>
+        <div><dt>Entrega</dt><dd>A domicilio o en el local</dd></div>
         <div><dt>Teléfono</dt><dd><a href="tel:+523347901796" data-cta="ubicacion">33 4790 1796</a></dd></div>
       </dl>
     </div>

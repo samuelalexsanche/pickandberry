@@ -2,4 +2,17 @@
 
 > Puesto de postres en Avenida Niños Héroes. Vende fresas con crema, matcha y otros postres. Atiende pedidos y dudas por teléfono: 33 4790 1796.
 
+## Precios (pesos mexicanos)
+
+- Fresas con crema: chico $60, mediano $110, grande $180
+- Matcha: 250 ml $50, 500 ml $110, 1 litro $170
+
+## Dirección, horario y entrega
+
+- Calle Carpinteros 559, colonia La Paz
+- 2:00 pm a 9:30 pm
+- Entrega a domicilio o en el local
+
+## Enlaces
+
 - [Página principal](https://samuelalexsanche.github.io/pickandberry/): qué vende, cómo pedir, ubicación y teléfono
